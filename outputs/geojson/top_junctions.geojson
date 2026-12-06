@@ -1,0 +1,28 @@
+{
+"type": "FeatureCollection",
+"name": "top_junctions",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "rank": 1, "btw": 0.2286574821332632, "degree": 4, "dist_forest_m": 3322.4940470226948 }, "geometry": { "type": "Point", "coordinates": [ 10.231935, 36.700338 ] } },
+{ "type": "Feature", "properties": { "rank": 2, "btw": 0.20675717602680982, "degree": 4, "dist_forest_m": 1233.0253551351989 }, "geometry": { "type": "Point", "coordinates": [ 10.226452, 36.635087 ] } },
+{ "type": "Feature", "properties": { "rank": 3, "btw": 0.18784960455747013, "degree": 3, "dist_forest_m": 1164.3492223169555 }, "geometry": { "type": "Point", "coordinates": [ 10.228209, 36.635223 ] } },
+{ "type": "Feature", "properties": { "rank": 4, "btw": 0.17607552118772288, "degree": 3, "dist_forest_m": 1075.8146496211646 }, "geometry": { "type": "Point", "coordinates": [ 10.23768, 36.635909 ] } },
+{ "type": "Feature", "properties": { "rank": 5, "btw": 0.17229316473266262, "degree": 3, "dist_forest_m": 1952.5328301095233 }, "geometry": { "type": "Point", "coordinates": [ 10.177929, 36.620422 ] } },
+{ "type": "Feature", "properties": { "rank": 6, "btw": 0.17201467733838016, "degree": 3, "dist_forest_m": 1932.6470326098254 }, "geometry": { "type": "Point", "coordinates": [ 10.177774, 36.620225 ] } },
+{ "type": "Feature", "properties": { "rank": 7, "btw": 0.1714906233964246, "degree": 3, "dist_forest_m": 1831.8534385032738 }, "geometry": { "type": "Point", "coordinates": [ 10.176683, 36.619161 ] } },
+{ "type": "Feature", "properties": { "rank": 8, "btw": 0.17003502433558745, "degree": 3, "dist_forest_m": 1802.3440349046095 }, "geometry": { "type": "Point", "coordinates": [ 10.175656, 36.618702 ] } },
+{ "type": "Feature", "properties": { "rank": 9, "btw": 0.16024250797134276, "degree": 4, "dist_forest_m": 3304.0273525511543 }, "geometry": { "type": "Point", "coordinates": [ 10.263362, 36.710587 ] } },
+{ "type": "Feature", "properties": { "rank": 10, "btw": 0.15993062122977353, "degree": 3, "dist_forest_m": 1888.0083332458732 }, "geometry": { "type": "Point", "coordinates": [ 10.215455, 36.633643 ] } },
+{ "type": "Feature", "properties": { "rank": 11, "btw": 0.15814887610717879, "degree": 3, "dist_forest_m": 2033.0480513027826 }, "geometry": { "type": "Point", "coordinates": [ 10.213467, 36.633312 ] } },
+{ "type": "Feature", "properties": { "rank": 12, "btw": 0.15807614400420467, "degree": 4, "dist_forest_m": 2085.2518232592556 }, "geometry": { "type": "Point", "coordinates": [ 10.212754, 36.633166 ] } },
+{ "type": "Feature", "properties": { "rank": 13, "btw": 0.14945145639337196, "degree": 3, "dist_forest_m": 1272.0540599385608 }, "geometry": { "type": "Point", "coordinates": [ 10.225491, 36.634953 ] } },
+{ "type": "Feature", "properties": { "rank": 14, "btw": 0.14902846179449619, "degree": 3, "dist_forest_m": 1305.8191792533312 }, "geometry": { "type": "Point", "coordinates": [ 10.22482, 36.634904 ] } },
+{ "type": "Feature", "properties": { "rank": 15, "btw": 0.14862058781702822, "degree": 3, "dist_forest_m": 1505.2178758923405 }, "geometry": { "type": "Point", "coordinates": [ 10.221155, 36.634432 ] } },
+{ "type": "Feature", "properties": { "rank": 16, "btw": 0.14477727037565938, "degree": 3, "dist_forest_m": 2297.4685262058861 }, "geometry": { "type": "Point", "coordinates": [ 10.274384, 36.694703 ] } },
+{ "type": "Feature", "properties": { "rank": 17, "btw": 0.14440136024344583, "degree": 3, "dist_forest_m": 3412.2056711900113 }, "geometry": { "type": "Point", "coordinates": [ 10.232585, 36.699696 ] } },
+{ "type": "Feature", "properties": { "rank": 18, "btw": 0.14192483213717733, "degree": 3, "dist_forest_m": 2280.7406371410375 }, "geometry": { "type": "Point", "coordinates": [ 10.275255, 36.693342 ] } },
+{ "type": "Feature", "properties": { "rank": 19, "btw": 0.14173553726917365, "degree": 4, "dist_forest_m": 1162.1575248890588 }, "geometry": { "type": "Point", "coordinates": [ 10.253636, 36.636598 ] } },
+{ "type": "Feature", "properties": { "rank": 20, "btw": 0.13839454983900365, "degree": 5, "dist_forest_m": 2957.2619079986252 }, "geometry": { "type": "Point", "coordinates": [ 10.302245, 36.634799 ] } }
+]
+}
